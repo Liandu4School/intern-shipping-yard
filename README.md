@@ -21,14 +21,19 @@ is still open, and this README will be rewritten as it firms up.
 
 ## Getting started
 
+**Prerequisites:** Node.js LTS (even-numbered release line) and Git.
+
+Right now the repo carries conventions, not code — so setup is just:
+
 ```bash
 git clone https://github.com/liandus-droid/intern-shipping-yard.git
 cd intern-shipping-yard
-npm install
-npm run dev
 ```
 
-> `npm install` and `npm run dev` will work once `package.json` lands — see Status above.
+Then read [CLAUDE.md](CLAUDE.md) before your first change.
+
+Once the app scaffold lands, `npm install` and `npm run dev` become the entry point and
+this section will say so.
 
 ## Conventions
 
