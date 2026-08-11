@@ -26,7 +26,7 @@ is still open, and this README will be rewritten as it firms up.
 Right now the repo carries conventions, not code — so setup is just:
 
 ```bash
-git clone https://github.com/liandus-droid/intern-shipping-yard.git
+git clone https://github.com/Liandu4School/intern-shipping-yard.git
 cd intern-shipping-yard
 ```
 
