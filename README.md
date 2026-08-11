@@ -3,10 +3,11 @@
 > **Status:** early scaffold. The repo, toolchain, and conventions are in place; the
 > application itself is not built yet.
 
-<!-- TODO: replace this paragraph once the product scope is locked. -->
-A capstone project for the AI-assisted development track. The working idea is a place
-where intern-sized pieces of work get tracked from picked-up to shipped — but the scope
-is still open, and this README will be rewritten as it firms up.
+My repo for my FlyRank internship, and the capstone project for the AI-assisted
+development track.
+
+<!-- TODO: replace this line once the product scope is locked. -->
+Scope is still being defined — this README will be rewritten as it firms up.
 
 ## Stack
 

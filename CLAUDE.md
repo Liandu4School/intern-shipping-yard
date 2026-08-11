@@ -4,9 +4,9 @@ Context for Claude Code working in this repository. Read this before making chan
 
 ## What this project is
 
-Intern Shipping Yard — the capstone for an AI-assisted development track. Scope is still
-being defined; see [README.md](README.md). Until the scope is locked, prefer asking over
-inventing product behaviour.
+Intern Shipping Yard — Liandu's FlyRank internship repo, and the capstone for an
+AI-assisted development track. Scope is still being defined; see [README.md](README.md).
+Until the scope is locked, prefer asking over inventing product behaviour.
 
 ## Stack
 
