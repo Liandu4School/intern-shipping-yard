@@ -10,11 +10,20 @@ Until the scope is locked, prefer asking over inventing product behaviour.
 
 ## Stack
 
-- **TypeScript**, strict mode. No `any` without a comment explaining why.
-- **Node.js LTS** (even-numbered release line). Pinned in `.nvmrc` once the app scaffold lands.
-- **npm** for packages — commit `package-lock.json`, never delete it to resolve a conflict.
-- **Vitest** for tests, colocated as `*.test.ts` next to the code under test.
-- **ESLint + Prettier**. Prettier owns formatting; don't hand-format or argue with it.
+- **Python 3.12**, in a virtual environment at `.venv/`. Never install into the system Python.
+- **pip** for packages, pinned in `requirements.txt` once the first dependency lands.
+- **pytest** for tests, in `tests/`, files named `test_*.py`.
+- **Ruff** for linting and formatting. Ruff owns formatting; don't hand-format or argue with it.
+- **Type hints** on every public function.
+
+## Commands
+
+```bash
+python3.12 -m venv .venv && source .venv/bin/activate   # once per clone, then activate each session
+pip install -r requirements.txt                          # once requirements.txt exists
+ruff check . && ruff format --check .                    # lint and format check
+pytest                                                   # tests
+```
 
 ## Conventions
 
@@ -40,11 +49,12 @@ Types in use: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `perf`, `build
 
 ### Code
 
-- Named exports over default exports.
-- Files are `kebab-case.ts`; types and components are `PascalCase`; everything else is `camelCase`.
-- Colocate by feature, not by layer — `src/features/<feature>/` holds its own components,
-  logic, and tests.
-- Handle errors where you can act on them. Don't swallow them to make a type check pass.
+- `snake_case` for modules, functions and variables; `PascalCase` for classes;
+  `UPPER_SNAKE_CASE` for constants.
+- Prefer the standard library. Ask before adding a dependency.
+- Group code by feature, not by layer — each feature keeps its own logic and tests together.
+- Handle errors where you can act on them. No bare `except:`, and don't swallow errors to
+  make a check pass.
 
 ### Tests
 
@@ -53,7 +63,8 @@ Types in use: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `perf`, `build
 
 ## Working agreements for Claude
 
-- **Verify before claiming.** Run the tests or the build and quote the output. Don't report
+- **Activate `.venv` first.** Run every command inside the virtual environment.
+- **Verify before claiming.** Run the tests or the linter and quote the output. Don't report
   something as working because it looks right.
 - **Match the surrounding code.** Follow the idiom already in the file over a general best
   practice imported from elsewhere.
@@ -61,4 +72,5 @@ Types in use: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `perf`, `build
   current task.
 - **Ask when genuinely ambiguous**, especially about product behaviour — the scope above is
   not settled yet.
-- **Never commit secrets.** `.env` is gitignored; `.env.example` is the tracked template.
+- **Never commit secrets.** `.env` and `.venv/` are gitignored; `.env.example` is the tracked
+  template.
