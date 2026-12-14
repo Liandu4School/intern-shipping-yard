@@ -13,28 +13,29 @@ Scope is still being defined — this README will be rewritten as it firms up.
 
 | Layer | Choice |
 |---|---|
-| Language | TypeScript (strict mode) |
-| Runtime | Node.js LTS |
-| Package manager | npm |
-| Testing | Vitest |
-| Lint / format | ESLint + Prettier |
+| Language | Python 3.12 |
+| Environment | venv (`.venv/`) |
+| Packages | pip + `requirements.txt` |
+| Testing | pytest |
+| Lint / format | Ruff |
 | AI assistant | Claude Code |
 
 ## Getting started
 
-**Prerequisites:** Node.js LTS (even-numbered release line) and Git.
+**Prerequisites:** Python 3.12 and Git.
 
 Right now the repo carries conventions, not code — so setup is just:
 
 ```bash
 git clone https://github.com/Liandu4School/intern-shipping-yard.git
 cd intern-shipping-yard
+python3.12 -m venv .venv && source .venv/bin/activate
 ```
 
 Then read [CLAUDE.md](CLAUDE.md) before your first change.
 
-Once the app scaffold lands, `npm install` and `npm run dev` become the entry point and
-this section will say so.
+Once the first code lands, `pip install -r requirements.txt` and `pytest` become the entry
+point and this section will say so.
 
 ## Conventions
 
